@@ -1,0 +1,147 @@
+/* General page style */
+body {
+  margin: 0;
+  padding: 10px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Page Title */
+.page-title {
+  text-align: center;
+  font-size: 2.0rem;
+  font-weight: bold;
+  background: linear-gradient(90deg, #ff7e5f, #feb47b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+}
+
+/* Sub Title */
+.page-subtitle {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* Card container (grid layout) */
+.cardContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 10px;
+  align-items: start;
+
+}
+
+/* Card */
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  background: white;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Card image */
+.card-image {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-bottom: 1px solid #eee;
+}
+
+/* Card content */
+.card-content {
+  padding: 15px;
+  text-align: center;
+}
+
+.card-title {
+  font-size: 1.4rem;
+  font-weight: bold;
+  margin: 5px 0;
+  background: linear-gradient(90deg, #36d1dc, #5b86e5);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.food-name {
+  font-size: 1rem;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+.time-info p {
+  font-size: 0.9rem;
+  color: #555;
+  margin: 3px 0;
+}
+
+.author {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #ff7e5f;
+}
+
+/* Button */
+.toggle-btn {
+  margin-top: 15px;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(90deg, #ff512f, #dd2476);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.toggle-btn:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #dd2476, #ff512f);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .page-title {
+    font-size: 2.2rem;
+  }
+
+  .page-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .card-image {
+    height: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-title {
+    font-size: 1.8rem;
+  }
+
+  .page-subtitle {
+    font-size: 1rem;
+  }
+
+  .card-content {
+    padding: 10px;
+  }
+
+  .toggle-btn {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}
